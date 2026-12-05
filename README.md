@@ -1,6 +1,6 @@
 # Exotic Matter Dimensions
 *Exotic Matter Dimensions* is an incremental game loosely inspired by titles including *Antimatter Dimensions*, *Synergism* and *Incremental Mass Rewritten*.
-## The Changelog of the Future
+## The Changelog of the 
 ### Content
 #### Achievements
 * Go from galaxy 0 to X without assigning stars
